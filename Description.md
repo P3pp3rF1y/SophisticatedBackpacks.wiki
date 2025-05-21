@@ -296,5 +296,5 @@ Sophisticated Backpacks includes a wide range of configuration options to help c
 
 - Adjust the number of inventory and upgrade slots for each backpack tier.  
 - Set the number of filter slots available in various upgrades.  
-- Configure range, speed, and other behavior for specific upgrades—for example, the pickup radius of the Magnet Upgrade.  
-- Disable individual backpacks or upgrades entirely if they don’t fit your modpack’s theme—this removes their recipes and hides them from the creative menu and recipe viewers.
+- Configure range, speed, and other behavior for specific upgrades - for example, the pickup radius of the Magnet Upgrade.  
+- Disable individual backpacks or upgrades entirely if they don’t fit your modpack’s theme - this removes their recipes and hides them from the creative menu and recipe viewers.
