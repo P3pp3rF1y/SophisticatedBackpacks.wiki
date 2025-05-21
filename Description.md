@@ -241,11 +241,6 @@ Grants infinite supply of items in designated backpack slots—items in those sl
 
 By default, the Survival version has no recipe and is meant to be gated by modpack progression.
 
-
-### Chipped Upgrades (maybe put under Compats section???)
-
-### Sawmill upgrade same things as above
-
 ## Compatibility
 
 ### Curios  
