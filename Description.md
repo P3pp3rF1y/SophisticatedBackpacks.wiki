@@ -28,7 +28,7 @@ To dye a backpack, place it in a crafting grid along with dyes. The color mixing
 
 You can keep applying additional dyes to a backpack that already has colors, blending them with the existing ones to create even more combinations. To reset the colors, simply right-click the backpack on a water-filled cauldron to wash them off.
 
-> TODO recipe image (rotating image file?)
+![Backpack color crafting](https://github.com/user-attachments/assets/cc00389b-5f56-4748-8d40-843e102ab47a)
 
 Backpacks can also have colors applied using Sophisticated Storage’s Decoration Table. Colors selected in the table can be applied directly through its interface or transferred to a paintbrush, which can then be used to color backpacks placed in the world.
 
