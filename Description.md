@@ -1,10 +1,6 @@
-# TODO copy / paste all images !!!!!!!
-
 **Sophisticated Backpacks** introduces upgradable and highly customizable backpacks designed for convenient portable storage. Backpacks come in multiple tiers, each offering increased capacity and support for more upgrades that enhance functionality. They can be worn by the player or placed in the world like a block, making them both functional and flexible. Backpack appearance can be personalized by applying a main color and an accent color, allowing for a unique and easily recognizable look.
 
-> __TODO replace image__
-
-![Sophisticated Storage Banner](https://github.com/user-attachments/assets/ba0d3b55-6200-4dcb-b71e-137cd814f711)
+![Sophisticated Backpacks Banner](https://github.com/user-attachments/assets/9e7a1315-f0e4-4a29-b0ed-14a81c25584f)
 
 ### Backpack in Item Form  
 Backpacks can be opened directly using the **Open Backpack** key (**B** by default) or by right-clicking while held in hand. Their inventory can also be accessed from the player's inventory by hovering over them with the mouse and pressing the open key. When equipped in the chest slot, the backpack is rendered on the player. With Curios compatibility, it can also be worn and displayed when placed in the "Back" slot, providing an alternative way to carry it.
@@ -15,7 +11,7 @@ Backpacks can be placed in the world by sneak-right-clicking on a block. Once pl
 >TODO image of backpack in world with hopper connected?
 
 ### Backpack Tiers  
-Backpacks can be upgraded through five tiers: Leather, Iron, Gold, Diamond, and Netherite. Each tier increases both the number of storage slots and the number of upgrade slots available, allowing players to enhance their backpacks to suit different needs and stages of gameplay.
+Backpacks can be upgraded through six tiers: Leather, Copper, Iron, Gold, Diamond, and Netherite. Each tier increases both the number of storage slots and the number of upgrade slots available, allowing players to enhance their backpacks to suit different needs and stages of gameplay
 
 > TODO image with tiers
 
