@@ -8,7 +8,7 @@ Backpacks can be opened directly using the **Open Backpack** key (**B** by defau
 ### Backpack in the World  
 Backpacks can be placed in the world by sneak-right-clicking on a block. Once placed, they can be accessed just like any other container. In block form, they also support automation — items can be inserted or extracted using hoppers, pipes, or other modded systems that interact with inventories. To pick the backpack back up, simply sneak-right-click it with an empty hand, or break it like any regular block to collect it as an item.
 
->TODO image of backpack in world with hopper connected?
+![Backpack in world](https://github.com/user-attachments/assets/b480e74c-65be-410f-85d9-387748c56266)
 
 ### Backpack Tiers  
 Backpacks can be upgraded through six tiers: Leather, Copper, Iron, Gold, Diamond, and Netherite. Each tier increases both the number of storage slots and the number of upgrade slots available, allowing players to enhance their backpacks to suit different needs and stages of gameplay
