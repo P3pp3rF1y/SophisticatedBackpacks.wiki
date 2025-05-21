@@ -13,7 +13,7 @@ Backpacks can be placed in the world by sneak-right-clicking on a block. Once pl
 ### Backpack Tiers  
 Backpacks can be upgraded through six tiers: Leather, Copper, Iron, Gold, Diamond, and Netherite. Each tier increases both the number of storage slots and the number of upgrade slots available, allowing players to enhance their backpacks to suit different needs and stages of gameplay
 
-> TODO image with tiers
+![Backpack Tiers](https://github.com/user-attachments/assets/4b173095-bbbc-42e1-b8ae-4183ffc694bd)
 
 ### Loot and Mob Spawning  
 Backpacks and some upgrades can occasionally be found in loot chests throughout the world. On rare occasions, mobs may spawn wearing backpacks, sometimes with a bit of loot inside, and sometimes even playing a tune when they appear.
