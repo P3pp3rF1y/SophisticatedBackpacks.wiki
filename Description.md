@@ -3,7 +3,7 @@
 ![Sophisticated Backpacks Banner](https://github.com/user-attachments/assets/d3966565-8350-4256-a705-a61ca3abd09f)
 
 [![Discord](https://img.shields.io/discord/810643286511190016?style=for-the-badge&logo=discord&label=Discord&labelColor=FFFFFF&color=5865F2)
-](https://discord.com/invite/ZNxRYScDS7) | [![Static Badge](https://img.shields.io/badge/P3pp3rf1y-FFFFFF?style=for-the-badge&logo=kofi&label=Ko-Fi&labelColor=FFFFFF&color=202020)](https://ko-fi.com/p3pp3rf1y)
+](https://discord.com/invite/ZNxRYScDS7)   [![Static Badge](https://img.shields.io/badge/P3pp3rf1y-FFFFFF?style=for-the-badge&logo=kofi&label=Ko-Fi&labelColor=FFFFFF&color=202020)](https://ko-fi.com/p3pp3rf1y)
 ### Backpack in Item Form  
 Backpacks can be opened directly using the **Open Backpack** key (**B** by default) or by right-clicking while held in hand. Their inventory can also be accessed from the player's inventory by hovering over them with the mouse and pressing the open key. When equipped in the chest slot, the backpack is rendered on the player. With Curios compatibility, it can also be worn and displayed when placed in the "Back" slot, providing an alternative way to carry it.
 
